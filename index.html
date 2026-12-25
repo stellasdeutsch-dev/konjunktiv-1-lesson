@@ -7,9 +7,7 @@
 <meta name="description" content="Konjunktiv I в немецком: как собрать, где живёт и как пересказывать чужие слова. Разбор с анимациями, тренажёрами и тестом.">
 <link rel="icon" href="media/favicon.png">
 <script defer src="assets/gsap-bundle.min.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Unbounded:wght@300;400;500;600&family=Mr+Dafoe&display=swap">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
 :root{
   color-scheme:dark;
@@ -737,6 +735,25 @@ body{font-size:15px}.lead,.hero-sub{font-size:15.500px}.sec{padding-block:72px}
 .hero-sub{background:var(--bg);padding:11px 14px;margin-inline:-2px}
 @media (min-width:760px){.hero .bubble{margin-top:44px}.hero-sub{max-width:36em}}
 /* ==== end ==== */
+/* ==== edges ==== */
+/* narrow phone: family tree, letter blocks and table rows stay inside their panel */
+@media (max-width:374px){
+  .hero .btn{letter-spacing:0;font-size:13.5px;padding-inline:14px;text-align:center}
+  .tree-body{grid-template-columns:auto 26px minmax(0,1fr)}.tree-body,.leaves,.branches{height:228px}
+  .root{padding:10px 8px}.root span{font-size:22px}
+  .leaves li{height:68px;padding-inline:9px}.leaves li b,.leaves li span{white-space:normal;line-height:1.25}
+  .blocks{font-size:60px;height:80px}.blk{padding-inline:8px}
+  .row{grid-template-columns:58px minmax(0,1fr) auto;gap:6px}.row .f{font-size:32px}.row .t{text-transform:none;letter-spacing:-.03em}
+}
+@media (max-width:419px){.leaves li b,.leaves li span{font-size:13px;letter-spacing:-.045em}}
+/* tablet and up: air at the sides, the button is on the first screen */
+@media (min-width:760px) and (max-width:1140px){.wrap{padding-inline:28px}}
+@media (min-width:760px){
+  .l2{font-size:clamp(200px,23vw,260px)!important}
+  .script{white-space:nowrap;font-size:clamp(112px,14.6vw,150px)}
+  .hero .bubble{margin-top:44px}
+}
+/* ==== edges end ==== */
 </style>
 </head>
 <body>
